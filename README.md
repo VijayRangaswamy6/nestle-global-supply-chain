@@ -1,92 +1,34 @@
-# Nestlé Global Supply Chain Management
+# Nestlé supply chain case study
 
-A comprehensive case study analyzing Nestlé's global supply chain strategy, digital transformation, operational performance, sustainability initiatives, and future recommendations.
+**Vijay Rangaswamy · B.Sc. (Hons.) Data Science & Analytics · M. S. Ramaiah University of Applied Sciences**
 
----
+How can a global food business trace disruption beyond its direct suppliers while still letting local teams respond quickly? This [14-slide presentation](Nestle%20SCM%20PPT.pptx) follows the path from procurement to production and distribution. It examines where centralised systems help and where they leave gaps.
 
-## Overview
+## Reading guide
 
-This project presents an end-to-end analysis of Nestlé's global supply chain, covering procurement, manufacturing, inventory management, logistics, digital transformation, sustainability, and performance evaluation.
+| Slides | Focus | Question |
+|---|---|---|
+| 1–3 | Company background | How did the operating network develop? |
+| 4–6 | Supplier tiers and production stages | Where could a disruption first become visible? |
+| 7–10 | Regional operations, sourcing and technology | Which decisions benefit from a shared data platform? |
+| 11–12 | 2024–2025 performance and trade-offs | What could headline indicators miss? |
+| 13–14 | Recommendations | How could a team test the proposals? |
 
-The study examines how the world's largest food and beverage company manages one of the most complex supply chain networks while balancing operational efficiency, digital innovation, sustainability, and business growth.
+## Turning recommendations into measurable questions
 
----
+The following measures extend the discussion on slide 13. They are proposed tests. The deck does not contain the operational records needed to calculate them.
 
-## Project Objectives
+| Proposal | Measure to track | What else to check |
+|---|---|---|
+| Retrain affected employees | Share of participants working in a new role after 90 days | Retention after six months |
+| Improve supplier traceability | Share of input volume traceable through two supplier tiers | Audit a sample against source records |
+| Improve packaging recovery | Material actually recovered as a share of material sold | Collection coverage in each market |
+| Forecast supply disruptions | Days of warning before a confirmed disruption | False alarms per site per month |
 
-* Analyze Nestlé's end-to-end supply chain network.
-* Study procurement, manufacturing, inventory, and logistics strategies.
-* Evaluate digital transformation initiatives including SAP, AI, and IoT.
-* Identify major operational challenges and risks.
-* Assess business performance using recent financial and operational metrics.
-* Recommend strategic improvements for future supply chain resilience.
+For example, an alert system that issues more warnings can appear to catch more disruptions while creating extra work for local teams. Compare it with the current process on the same sites and dates, and report both warning time and false alarms.
 
----
+## Scope
 
-## Topics Covered
+This is an academic case study based on public information. Company figures in the slides should be checked against the original reporting period before reuse. The recommendations are independent proposals. No internal company data or deployed forecasting system is presented.
 
-* Company Background
-* Farm-to-Fork Supply Chain
-* Supplier Tier Network
-* Production Process
-* Regional & Digital Architecture
-* Procurement Strategy
-* Production & Inventory Management
-* Logistics & E-commerce
-* Digital Transformation
-* Sustainability Initiatives
-* Performance Analysis
-* Supply Chain Challenges
-* Strategic Recommendations
-
----
-
-## Key Highlights
-
-* Analysis of operations across **188 countries**
-* Study of **330+ manufacturing facilities**
-* Supplier network covering **165,000+ farms**
-* Digital transformation using SAP, AI, and IoT
-* Supply chain performance analysis using recent operational and financial data
-* Strategic recommendations for improving resilience, transparency, and sustainability
-
----
-
-
-## Technologies & Tools
-
-* Microsoft PowerPoint
-* Supply Chain Management
-* Business Strategy
-* Data Visualization
-* Operations Management
-
----
-
-## Learning Outcomes
-
-This project demonstrates understanding of:
-
-* Global Supply Chain Management
-* Procurement & Supplier Management
-* Production Planning
-* Inventory Management
-* Logistics & Distribution
-* Digital Supply Chains
-* Sustainability in Operations
-* Strategic Business Analysis
-
----
-
-## Author
-
-**Vijay Rangaswamy**
-
-B.Sc. Data Science & Analytics (Hons.)
-M. S. Ramaiah University of Applied Sciences
-
----
-
-## Disclaimer
-
-This project was developed as part of an academic coursework assignment. Company names, trademarks, and publicly available information remain the property of their respective owners.
+Company names and trademarks belong to their respective owners.
